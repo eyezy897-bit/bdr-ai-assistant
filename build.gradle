@@ -1,16 +1,3 @@
 plugins {
-    id 'com.android.application'
-}
-
-android {
-    namespace 'com.bdr.aiassistant'
-    compileSdk 36
-
-    defaultConfig {
-        applicationId 'com.bdr.aiassistant'
-        minSdk 23
-        targetSdk 36
-        versionCode 1
-        versionName '1.0'
-    }
+    id 'com.android.application' version '8.13.2' apply false
 }
